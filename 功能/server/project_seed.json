@@ -1,0 +1,455 @@
+{
+  "shots": [
+    {
+      "id": "SH-01",
+      "title": "取雷",
+      "camera": "全景 · 极慢推进",
+      "duration": 2.75,
+      "desc": "神修横枪悬在云海上。雷君的两指从右侧逼近枪心，指间只剩一点白光。",
+      "image": "/design-media/shot01.webp",
+      "sampleStart": 0
+    },
+    {
+      "id": "SH-02",
+      "title": "抓空",
+      "camera": "近景 · 固定机位",
+      "duration": 2.5,
+      "desc": "神修垂指，枪心的白光熄灭。雷君两指合空，白雷落进画面下缘的第一枚金环。",
+      "image": "/design-media/shot02.webp",
+      "sampleStart": 2.75
+    },
+    {
+      "id": "SH-03",
+      "title": "锁腕",
+      "camera": "低机位大景",
+      "duration": 3,
+      "desc": "金链沿云海升起，最后一环在雷君腕侧扣合。巨掌张开，阴影掠过下方横枪的神修。",
+      "image": "/design-media/shot03.webp",
+      "sampleStart": 5.25
+    },
+    {
+      "id": "SH-04",
+      "title": "还雷",
+      "camera": "远景 · 缓缓拉远",
+      "duration": 3.75,
+      "desc": "巨掌退入暗云，金链松垂。一星余雷沿链滑回枪心，只剩米粒大小的白光。",
+      "image": "/design-media/shot04.webp",
+      "sampleStart": 8.25
+    }
+  ],
+  "assets": [
+    {
+      "id": "aspect",
+      "title": "雷君法相",
+      "type": "角色",
+      "image": "/design-media/aspect.webp",
+      "desc": "金瞳与雷冠隐在云中，巨掌决定镜头中的尺度。",
+      "tags": [
+        "雷君",
+        "法相"
+      ],
+      "url": "/design-media/aspect.webp"
+    },
+    {
+      "id": "character",
+      "title": "横枪神修",
+      "type": "角色",
+      "image": "/design-media/character.webp",
+      "desc": "横枪悬停的神修，以低垂的指尖引导余雷。",
+      "tags": [
+        "神修",
+        "角色参考"
+      ],
+      "url": "/design-media/character.webp"
+    },
+    {
+      "id": "scene",
+      "title": "万籁雷池",
+      "type": "场景",
+      "image": "/design-media/scene.webp",
+      "desc": "金殿、云海与紫电构成雷池的空间参考。",
+      "tags": [
+        "云海",
+        "雷池"
+      ],
+      "url": "/design-media/scene.webp"
+    },
+    {
+      "id": "prop",
+      "title": "金环锁链",
+      "type": "道具",
+      "image": "/design-media/prop.webp",
+      "desc": "腕侧的铜金环和链条，沿着链节传递白雷。",
+      "tags": [
+        "金环",
+        "锁链"
+      ],
+      "url": "/design-media/prop.webp"
+    },
+    {
+      "id": "frame0",
+      "title": "取雷 · 关键帧",
+      "type": "image",
+      "image": "/design-media/shot01.webp",
+      "desc": "神修横枪悬在云海上。雷君的两指从右侧逼近枪心，指间只剩一点白光。",
+      "tags": [
+        "分镜关键帧",
+        "SH-01"
+      ],
+      "url": "/design-media/shot01.webp"
+    },
+    {
+      "id": "frame1",
+      "title": "抓空 · 关键帧",
+      "type": "image",
+      "image": "/design-media/shot02.webp",
+      "desc": "神修垂指，枪心的白光熄灭。雷君两指合空，白雷落进画面下缘的第一枚金环。",
+      "tags": [
+        "分镜关键帧",
+        "SH-02"
+      ],
+      "url": "/design-media/shot02.webp"
+    },
+    {
+      "id": "frame2",
+      "title": "锁腕 · 关键帧",
+      "type": "image",
+      "image": "/design-media/shot03.webp",
+      "desc": "金链沿云海升起，最后一环在雷君腕侧扣合。巨掌张开，阴影掠过下方横枪的神修。",
+      "tags": [
+        "分镜关键帧",
+        "SH-03"
+      ],
+      "url": "/design-media/shot03.webp"
+    },
+    {
+      "id": "frame3",
+      "title": "还雷 · 关键帧",
+      "type": "image",
+      "image": "/design-media/shot04.webp",
+      "desc": "巨掌退入暗云，金链松垂。一星余雷沿链滑回枪心，只剩米粒大小的白光。",
+      "tags": [
+        "分镜关键帧",
+        "SH-04"
+      ],
+      "url": "/design-media/shot04.webp"
+    },
+    {
+      "id": "clip",
+      "title": "打斗节奏预演",
+      "type": "video",
+      "image": "/design-media/keyart.webp",
+      "desc": "四个镜头按剪辑顺序连播，横版 16∶9，24 帧/秒，含临时音效。",
+      "tags": [
+        "预演",
+        "12 秒"
+      ],
+      "url": "/design-media/preview.mp4",
+      "duration": 12,
+      "sample": true
+    }
+  ],
+  "script": {
+    "title": "云海斗法",
+    "text": "外景　雷池上空\n\n神修横枪悬在云海上。雷君的两指从右侧逼近枪心，指间只剩一点白光。\n\n神修垂指，枪心的白光熄灭。雷君两指合空，白雷落进画面下缘的第一枚金环。\n\n金链沿云海升起，最后一环在雷君腕侧扣合。巨掌张开，阴影掠过下方横枪的神修。\n\n巨掌退入暗云，金链松垂。一星余雷沿链滑回枪心，只剩米粒大小的白光。"
+  },
+  "graphs": [
+    {
+      "nodes": [
+        {
+          "id": "script",
+          "kind": "script",
+          "x": 8,
+          "y": 44,
+          "w": 210
+        },
+        {
+          "id": "ref-a",
+          "kind": "asset",
+          "ref": "scene",
+          "x": 8,
+          "y": 168,
+          "w": 210
+        },
+        {
+          "id": "ref-b",
+          "kind": "asset",
+          "ref": "character",
+          "compact": true,
+          "x": 8,
+          "y": 330,
+          "w": 210
+        },
+        {
+          "id": "shot",
+          "kind": "shot",
+          "x": 330,
+          "y": 102,
+          "w": 270
+        },
+        {
+          "id": "frame",
+          "kind": "image",
+          "ref": "frame0",
+          "x": 711,
+          "y": 44,
+          "w": 212
+        },
+        {
+          "id": "clip",
+          "kind": "video",
+          "ref": "clip",
+          "x": 711,
+          "y": 260,
+          "w": 212
+        }
+      ],
+      "edges": [
+        {
+          "from": "script",
+          "to": "shot"
+        },
+        {
+          "from": "ref-a",
+          "to": "shot"
+        },
+        {
+          "from": "ref-b",
+          "to": "shot"
+        },
+        {
+          "from": "shot",
+          "to": "frame"
+        },
+        {
+          "from": "frame",
+          "to": "clip"
+        }
+      ],
+      "shotId": "SH-01"
+    },
+    {
+      "nodes": [
+        {
+          "id": "script",
+          "kind": "script",
+          "x": 8,
+          "y": 44,
+          "w": 210
+        },
+        {
+          "id": "ref-a",
+          "kind": "asset",
+          "ref": "character",
+          "x": 8,
+          "y": 168,
+          "w": 210
+        },
+        {
+          "id": "ref-b",
+          "kind": "asset",
+          "ref": "prop",
+          "compact": true,
+          "x": 8,
+          "y": 330,
+          "w": 210
+        },
+        {
+          "id": "shot",
+          "kind": "shot",
+          "x": 330,
+          "y": 102,
+          "w": 270
+        },
+        {
+          "id": "frame",
+          "kind": "image",
+          "ref": "frame1",
+          "x": 711,
+          "y": 44,
+          "w": 212
+        },
+        {
+          "id": "clip",
+          "kind": "video",
+          "ref": "clip",
+          "x": 711,
+          "y": 260,
+          "w": 212
+        }
+      ],
+      "edges": [
+        {
+          "from": "script",
+          "to": "shot"
+        },
+        {
+          "from": "ref-a",
+          "to": "shot"
+        },
+        {
+          "from": "ref-b",
+          "to": "shot"
+        },
+        {
+          "from": "shot",
+          "to": "frame"
+        },
+        {
+          "from": "frame",
+          "to": "clip"
+        }
+      ],
+      "shotId": "SH-02"
+    },
+    {
+      "nodes": [
+        {
+          "id": "script",
+          "kind": "script",
+          "x": 8,
+          "y": 44,
+          "w": 210
+        },
+        {
+          "id": "ref-a",
+          "kind": "asset",
+          "ref": "aspect",
+          "x": 8,
+          "y": 168,
+          "w": 210
+        },
+        {
+          "id": "ref-b",
+          "kind": "asset",
+          "ref": "prop",
+          "compact": true,
+          "x": 8,
+          "y": 330,
+          "w": 210
+        },
+        {
+          "id": "shot",
+          "kind": "shot",
+          "x": 330,
+          "y": 102,
+          "w": 270
+        },
+        {
+          "id": "frame",
+          "kind": "image",
+          "ref": "frame2",
+          "x": 711,
+          "y": 44,
+          "w": 212
+        },
+        {
+          "id": "clip",
+          "kind": "video",
+          "ref": "clip",
+          "x": 711,
+          "y": 260,
+          "w": 212
+        }
+      ],
+      "edges": [
+        {
+          "from": "script",
+          "to": "shot"
+        },
+        {
+          "from": "ref-a",
+          "to": "shot"
+        },
+        {
+          "from": "ref-b",
+          "to": "shot"
+        },
+        {
+          "from": "shot",
+          "to": "frame"
+        },
+        {
+          "from": "frame",
+          "to": "clip"
+        }
+      ],
+      "shotId": "SH-03"
+    },
+    {
+      "nodes": [
+        {
+          "id": "script",
+          "kind": "script",
+          "x": 8,
+          "y": 44,
+          "w": 210
+        },
+        {
+          "id": "ref-a",
+          "kind": "asset",
+          "ref": "character",
+          "x": 8,
+          "y": 168,
+          "w": 210
+        },
+        {
+          "id": "ref-b",
+          "kind": "asset",
+          "ref": "scene",
+          "compact": true,
+          "x": 8,
+          "y": 330,
+          "w": 210
+        },
+        {
+          "id": "shot",
+          "kind": "shot",
+          "x": 330,
+          "y": 102,
+          "w": 270
+        },
+        {
+          "id": "frame",
+          "kind": "image",
+          "ref": "frame3",
+          "x": 711,
+          "y": 44,
+          "w": 212
+        },
+        {
+          "id": "clip",
+          "kind": "video",
+          "ref": "clip",
+          "x": 711,
+          "y": 260,
+          "w": 212
+        }
+      ],
+      "edges": [
+        {
+          "from": "script",
+          "to": "shot"
+        },
+        {
+          "from": "ref-a",
+          "to": "shot"
+        },
+        {
+          "from": "ref-b",
+          "to": "shot"
+        },
+        {
+          "from": "shot",
+          "to": "frame"
+        },
+        {
+          "from": "frame",
+          "to": "clip"
+        }
+      ],
+      "shotId": "SH-04"
+    }
+  ],
+  "jobs": []
+}

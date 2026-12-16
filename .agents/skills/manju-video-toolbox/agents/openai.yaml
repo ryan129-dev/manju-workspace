@@ -1,0 +1,4 @@
+interface:
+  display_name: "后期"
+  short_description: "检查已有成片，按需剪辑、配乐、混音、补帧和超分，保留各版记录"
+  default_prompt: "用 $manju-video-toolbox 检查这版成片的卡顿和声画同步，先只说问题和位置。"

@@ -1,0 +1,202 @@
+.fight-back, .fight-sources a, .fight-lesson footer a {
+  color: var(--gold);
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+.fight-back:hover, .fight-sources a:hover, .fight-lesson footer a:hover { text-decoration: underline; }
+.fight-back { margin-left: auto; font-size: 13px; }
+.fight-shortcut strong { color: var(--gold); }
+.fight-mobile-link { display: none; }
+@media (max-width: 1050px) {
+  .fight-mobile-link { display: inline; }
+  .fight-shortcut { display: none; }
+}
+@media (max-width: 440px) {
+  .pl-tabs:has(a[href="#experience/fights"]) { flex-wrap: wrap; gap: 0 10px; font-size: 12px; }
+}
+.fight-layout {
+  display: grid;
+  grid-template-columns: clamp(220px, 21vw, 305px) minmax(0, 1fr);
+  gap: clamp(24px, 3.6vw, 60px);
+  align-items: start;
+  margin-top: 22px;
+}
+.fight-index { position: sticky; top: 16px; min-width: 0; }
+.fight-list {
+  position: relative;
+  max-height: calc(100dvh - 184px);
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: 2px 10px 2px 2px;
+  border-right: 1px solid var(--line);
+}
+.fight-list h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 10px 6px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 550;
+  letter-spacing: .08em;
+}
+.fight-list h2:first-child { margin-top: 0; }
+.fight-list h2::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+.fight-entry {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 1px 10px;
+  padding: 8px 10px;
+  text-decoration: none;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  outline-offset: -2px;
+}
+.fight-entry:hover { background: #242624; }
+.fight-entry span, .fight-entry small { color: var(--muted); font-size: 12px; }
+.fight-entry span { font-family: var(--mono); grid-row: 1 / 3; }
+.fight-entry strong { font-weight: 560; }
+.fight-entry[aria-current] { color: var(--gold); background: #352c20; border-color: #745d3b; }
+.fight-entry[aria-current] span { color: inherit; }
+.fight-picker { display: none; }
+
+.fight-lesson { min-width: 0; max-width: 980px; overflow-wrap: anywhere; font-size: 15px; container-type: inline-size; }
+.fight-jump { margin-left: auto; color: var(--gold); padding: 3px 0; }
+.fight-jump:hover { text-decoration: underline; }
+.fight-analysis h3 small { display: inline-block; margin-left: 12px; font-size: 12px; color: var(--muted); font-weight: 400; }
+.fight-analysis .fight-scene { margin: 0 0 22px; padding-left: 14px; border-left: 2px solid #85663e; color: var(--text); }
+.fight-meta, .fight-lesson footer, .fight-sources > div, .fight-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+}
+.fight-meta, .fight-sources { font-size: 13px; color: var(--muted); }
+.fight-meta strong { font-size: 14px; color: var(--gold); font-weight: 550; }
+.fight-meta small {
+  border: 1px solid #4c4e48;
+  border-radius: 4px;
+  color: #c6c6bd;
+  font-size: 12px;
+  padding: 2px 7px;
+}
+.fight-lesson h2 { margin: 9px 0 10px; font-size: clamp(22px, 2.1vw, 31px); line-height: 1.45; text-wrap: balance; }
+.fight-lesson h3 { margin-bottom: 12px; font-size: 18px; font-weight: 610; }
+.fight-lesson p { color: #dbd9d2; line-height: 1.85; white-space: pre-line; }
+.fight-sources { margin: 12px 0 22px; display: grid; gap: 6px; }
+.fight-sources > div { align-items: baseline; }
+.fight-gallery {
+  margin: 0 0 26px;
+  background: #101111;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.fight-gallery figcaption {
+  position: sticky;
+  top: 0;
+  border-radius: 8px 8px 0 0;
+  padding: 12px 16px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+.fight-bar { font-size: 14px; gap: 6px 10px; }
+.fight-bar strong { font-weight: 550; }
+.fight-bar small { margin-right: auto; color: var(--muted); font-size: 12px; }
+.fight-bar span { font: 13px var(--mono); color: var(--gold); }
+.fight-bar .pv-button { padding: 4px 10px; min-height: 31px; font-size: 13px; }
+.fight-gallery p { margin-top: 6px; font-size: 14px; color: #e5c698; }
+.fight-image { display: block; width: 100%; cursor: zoom-in; }
+.fight-image img { display: block; width: 100%; height: auto; max-width: 900px; margin: auto; }
+.fight-gallery > span { display: block; padding: 18px; color: var(--muted); font-size: 14px; }
+
+.fight-beats, .fight-shots { margin: 0; padding: 0; list-style: none; }
+.fight-beats { display: grid; gap: 12px; }
+.fight-beats li {
+  display: grid;
+  grid-template-columns: auto minmax(7em, 19%) 1fr;
+  align-items: baseline;
+  gap: 14px;
+}
+.fight-beats span { color: var(--gold); font: 13px var(--mono); }
+.fight-beats strong, .fight-shots strong { font-weight: 560; line-height: 1.65; }
+.fight-exercise { margin-top: 24px; padding: 22px 0; border-block: 1px solid var(--line); }
+.fight-example { background: var(--panel); border-radius: 7px; margin: 15px 0; padding: 0 16px; }
+.fight-example[open] { padding-bottom: 18px; }
+.fight-example summary { padding: 14px 0; font-weight: 550; cursor: pointer; }
+.fight-example summary::marker, .fight-example summary:hover { color: var(--gold); }
+.fight-example small { color: var(--muted); font-size: 13px; line-height: 1.65; }
+.fight-example summary small { display: inline-block; margin-left: 12px; font-weight: 400; }
+.fight-example h4 { margin: 20px 0 8px; color: var(--gold); font-weight: 550; font-size: 13px; }
+.fight-shots li {
+  display: grid;
+  grid-template-columns: minmax(8em, 22%) 1fr;
+  gap: 15px;
+  align-items: baseline;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.fight-shots span { display: block; font: 13px var(--mono); color: #e2bc88; margin-bottom: 5px; }
+.fight-shots small { display: block; margin-top: 4px; }
+.fight-example .pv-button { margin-top: 5px; color: var(--gold); font-size: 14px; text-decoration: none; }
+.fight-check strong { margin-right: 12px; color: var(--gold); font-weight: 550; }
+.fight-lesson footer { justify-content: space-between; font-size: 14px; margin: 18px 0; }
+.fight-rights { color: var(--muted); font-size: 12px; }
+
+@container (min-width: 700px) {
+  .fight-reading:has(.is-tall) {
+    display: grid;
+    grid-template-columns: 47% minmax(0,1fr);
+    align-items: start;
+    gap: clamp(20px,3cqw,34px);
+  }
+  .is-tall { margin-bottom: 0; }
+  .is-tall figcaption { padding: 10px 12px; }
+  .is-tall .fight-bar strong { width: 100%; }
+  .is-tall .fight-bar { gap: 5px 8px; }
+  .is-tall + section .fight-beats li { grid-template-columns: auto 1fr; gap: 3px 10px; }
+  .is-tall + section .fight-beats p { grid-column: 2; }
+}
+@media (min-width: 931px) and (max-height: 990px) {
+  .fight-list h2 { margin: 12px 10px 4px; }
+  .fight-entry { padding-block: 5px; }
+}
+@media (min-width: 931px) and (max-height: 850px) {
+  .fight-entry { padding-block: 4px; gap: 0 8px; }
+  .fight-list { max-height: calc(100dvh - 158px); }
+}
+
+@media (max-width: 930px), (max-height: 480px) {
+  .fight-layout { display: block; margin-top: 12px; }
+  .fight-index { position: static; margin-bottom: 20px; }
+  .fight-list { display: none; }
+  .fight-picker {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 41px;
+    padding: 6px 12px;
+    text-overflow: ellipsis;
+    border: 1px solid #745d3b;
+    border-radius: 6px;
+    color: var(--gold);
+    background: #30291f;
+  }
+}
+@media (max-width: 650px) {
+  .fight-lesson { font-size: 14px; }
+  .fight-meta { gap: 6px 9px; }
+  .fight-back { font-size: 12px; }
+  .fight-beats li { grid-template-columns: auto 1fr; gap: 4px 12px; }
+  .fight-beats p { grid-column: 2; }
+  .fight-example { padding-inline: 12px; }
+  .fight-shots li { grid-template-columns: 1fr; gap: 5px; }
+  .fight-shots span { display: inline-block; margin: 0 10px 0 0; }
+  .fight-gallery figcaption { padding: 10px; }
+  .fight-bar strong { width: 100%; }
+  .fight-bar { gap: 8px; }
+  .fight-bar .pv-button { min-height: 34px; }
+}
+@media (max-height: 570px) {
+  .fight-gallery figcaption { position: static; }
+}

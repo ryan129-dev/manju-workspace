@@ -1,0 +1,41 @@
+.pl-script-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+.pl-script-actions .pl-source { margin: 0; min-width: 0; }
+.pl-script-actions a { color: var(--gold); text-decoration: none; font-size: 13px; }
+.pl-breakdown-action { color: var(--gold); font-size: 13px; padding: 6px 0; }
+.pl-breakdown-action:hover { text-decoration: underline; text-underline-offset: 3px; }
+.pl-video-dialog.vb-open[open] {
+  display: grid;
+  width: min(1200px, calc(100% - 24px));
+  height: min(88dvh, 780px);
+  grid-template-columns: minmax(0,1fr) 308px;
+  grid-template-rows: auto minmax(0,1fr);
+}
+.vb-open .pl-dialog-header { grid-column: 1 / -1; }
+.vb-open .pl-video-player { max-height: min(56dvh, 496px); }
+.vb-panel { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 16px 10px; border-left: 1px solid var(--line); min-height: 0; }
+.vb-status { color: var(--muted); font-size: 13px; padding: 0 4px; }
+.vb-list { width: 100%; display: flex; flex-direction: column; overflow: auto; gap: 8px; padding: 4px; }
+.vb-list:empty { display: none; }
+.vb-shot {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px;
+  text-align: left;
+  background: var(--bg);
+}
+.vb-shot:hover, .vb-shot[aria-current] { border-color: var(--gold); background: #322a21; }
+.vb-shot img { width: 96px; aspect-ratio: 16/9; background: #111; object-fit: contain; }
+.vb-shot strong { display: block; font-size: 14px; color: var(--gold); }
+.vb-shot span span { color: var(--text); font: 11px var(--mono); }
+@media (max-width: 820px) {
+  .pl-video-dialog.vb-open[open] { grid-template-columns: minmax(0,1fr); grid-template-rows: auto minmax(0,1fr) auto; }
+  .vb-open .pl-video-player { max-height: 34dvh; }
+  .vb-panel { border: 0; border-top: 1px solid var(--line); padding: 9px; gap: 5px; }
+  .vb-list { flex-direction: row; }
+  .vb-shot { display: block; width: 152px; }
+  .vb-shot img { display: block; width: 100%; }
+}

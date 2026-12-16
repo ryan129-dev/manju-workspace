@@ -1,0 +1,4 @@
+interface:
+  display_name: "漫剧老李 · 玄幻仙侠"
+  short_description: "设计仙侠斗法、神魔大战、法阵及巨型异象的攻守变化、特效层次、空间尺度和结尾"
+  default_prompt: "请用 $sd-xuanhuan-engine 拆这段玄幻打戏，写清双方如何换势、法术如何影响场地，以及最后一镜的空间结果。"

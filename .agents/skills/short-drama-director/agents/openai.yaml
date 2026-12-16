@@ -1,0 +1,4 @@
+interface:
+  display_name: "漫剧老李 · 打戏总控"
+  short_description: "按题材调度写实、武侠、玄幻分镜，核对节奏和连续性"
+  default_prompt: "请用 $short-drama-director 按这场戏的目标和强弱变化选择打戏拍法，再逐镜写清位置、动作、反馈和落点。"

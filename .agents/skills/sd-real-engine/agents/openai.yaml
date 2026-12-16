@@ -1,0 +1,4 @@
+interface:
+  display_name: "漫剧老李 · 写实动作"
+  short_description: "用重心转移、表演反应、镜头借位与多人轮转表现近身交锋、追逐和群戏"
+  default_prompt: "请用 $sd-real-engine 按写实拍法拆镜，写清双方位置、运动惯性、环境反馈和收尾。"

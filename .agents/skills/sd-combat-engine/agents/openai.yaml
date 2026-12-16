@@ -1,0 +1,4 @@
+interface:
+  display_name: "漫剧老李 · 通用武侠"
+  short_description: "梳理交手动机、攻守节奏和摄影机运动，设计镜头因果与视效层次"
+  default_prompt: "请用 $sd-combat-engine 从双方动机和场地变数起稿，写清每一回合的动作、反应和转折。"
